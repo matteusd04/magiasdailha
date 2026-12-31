@@ -3,35 +3,63 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#160A1F">
-<title>Magias da Ilha · Açaí na Armação</title>
-<meta name="description" content="Sorvetes e açaí Magias da Ilha, na pracinha da Armação do Pântano do Sul, Florianópolis. Açaí gelado, self-service, do seu jeito.">
-<link rel="preload" as="image" href="img/hero-big.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23160A1F%22%2F%3E%3Cpath%20d%3D%22M8%2011h16l-2.4%2013H10.4z%22%20fill%3D%22%23FFB23E%22%2F%3E%3Cpath%20d%3D%22M11%2011a5%205%200%200%201%2010%200z%22%20fill%3D%22%23FBF1E6%22%2F%3E%3C%2Fsvg%3E">
+<meta name="theme-color" content="#8D338D">
+<title>Magias da Ilha · Sorvetes e Açaí na Armação</title>
+<meta name="description" content="Sorvetes e açaí Magias da Ilha, na pracinha da Armação do Pântano do Sul, Florianópolis. Açaí gelado, sorvetes, cestinhas e self-service do seu jeito.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/logo-magias.jpg">
+<link rel="preload" as="image" href="img/layer-cup-opt.png">
+<link rel="preload" as="image" href="img/layer-acai-opt.png">
+<link rel="preload" as="image" href="img/layer-straw-opt.png">
+<link rel="preload" as="image" href="img/layer-milk-opt.png">
+<link rel="preload" as="image" href="img/layer-hazelnut-opt.png">
+<link rel="preload" as="image" href="img/cup-tropical-opt.png">
+<link rel="preload" as="image" href="img/cup-ninho-opt.png">
+<link rel="preload" as="image" href="img/cup-pacoca-opt.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%238D338D%22%2F%3E%3Cpath%20d%3D%22M8%2011h16l-2.4%2013H10.4z%22%20fill%3D%22%23FFBD3B%22%2F%3E%3Cpath%20d%3D%22M11%2011a5%205%200%200%201%2010%200z%22%20fill%3D%22%23FFFFFF%22%2F%3E%3C%2Fsvg%3E">
 <style>
 *{box-sizing:border-box}
-:root{color-scheme:dark;--bg:#160A1F;--ink:#FBF1E6;--text:#FBF1E6;--surface:#24122F;--accent:#FFB23E;--muted:#CDB9D3;--border:#4A3057;--brand:#FFB23E;--u:1px;--font-display:ui-rounded,"SF Pro Rounded","Arial Rounded MT Bold","Trebuchet MS",system-ui,sans-serif;--font-sans:ui-rounded,"SF Pro Rounded","Arial Rounded MT Bold","Trebuchet MS",system-ui,sans-serif;--radius:16px}html{background:var(--bg);scroll-behavior:smooth}
+:root{color-scheme:dark;--bg:#4B1659;--ink:#FFFFFF;--text:#FFFFFF;--surface:#5E1D6D;--surface-2:#722481;--brand:#8D338D;--brand-deep:#6E246F;--brand-bright:#A945AA;--accent:#FFBD3B;--accent-hover:#FFD06B;--muted:#F4E6F8;--border:rgba(255,255,255,.22);--u:1px;--font-display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;--font-sans:"DM Sans",system-ui,-apple-system,sans-serif;--radius:18px}
+html{background:var(--bg);scroll-behavior:smooth;scrollbar-color:#8D338D #4B1659;scrollbar-width:thin}
+::selection{background:var(--accent);color:#3A1044}
+a{color:var(--accent);text-decoration-thickness:1.5px;text-underline-offset:.22em;transition:color .2s ease,opacity .2s ease}
+a:hover{color:var(--accent-hover)}
 main{padding:0;max-width:none}
-.btn{display:inline-flex;align-items:center;gap:.5em;padding:14px 24px;border-radius:999px;font-weight:700;text-decoration:none;color:var(--ink);background:rgba(251,241,230,.08);border:1px solid var(--border)}
-.btn.primary{background:var(--accent);color:#231002;border-color:var(--accent)}
-.actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:0}
-.band{padding-block:clamp(64px,10vw,132px);padding-inline:24px}
-.wrap{max-width:1160px;margin-inline:auto}html,body{background:var(--bg);overflow-x:clip}
-body{margin:0;max-width:none;color:var(--ink);font-family:var(--font-sans);line-height:1.5}
-:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
-#story{position:relative;margin-inline:calc(50% - 50vw);width:100vw}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;padding:14px 26px;border-radius:999px;font-family:var(--font-sans);font-weight:700;font-size:15px;line-height:1.1;text-decoration:none;color:var(--ink);background:rgba(141,51,141,.36);border:1px solid rgba(255,255,255,.24);transition:transform .2s cubic-bezier(.16,1,.3,1),background-color .2s ease,border-color .2s ease,color .2s ease}
+.btn:hover{background:rgba(141,51,141,.62);border-color:rgba(255,255,255,.45);color:var(--ink);transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+.btn.primary{background:var(--accent);color:#3A1044;border-color:var(--accent);box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.btn.primary:hover{background:var(--accent-hover);border-color:var(--accent-hover);color:#2B0A33}
+.btn.brand{background:var(--brand);color:#FFFFFF;border-color:rgba(255,255,255,.2)}
+.btn.brand:hover{background:var(--brand-bright);border-color:rgba(255,255,255,.35);color:#FFFFFF}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0}
+.band{padding-block:clamp(76px,11vw,148px);padding-inline:24px}
+.wrap{max-width:1160px;margin-inline:auto}
+html,body{background:var(--bg);overflow-x:clip}
+body{margin:0;max-width:none;color:var(--ink);font-family:var(--font-sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px;border-radius:4px}
+#story{position:relative;margin-inline:0;width:100%}
 #stage{position:relative;background:var(--bg);padding:24px}
 #cv{display:none}
-#stage h1,#stage h2{font-family:var(--font-display);font-weight:800;line-height:1.02;letter-spacing:-.025em;margin:0;text-wrap:balance}
+#stage h1,#stage h2{font-family:var(--font-display);font-weight:800;line-height:1.0;letter-spacing:-.03em;margin:0;text-wrap:balance}
 #stage p{margin:0}
-.mast{display:flex;justify-content:space-between;align-items:center;gap:16px}
-.mast b{font:800 21px/1 var(--font-display);letter-spacing:-.02em}
-.mast a{color:var(--ink);font-weight:600;padding:12px 0;text-decoration:none}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:24px}
+.brand-link{display:inline-flex;align-items:center;background:var(--brand);padding:6px 12px;border-radius:14px;border:1px solid rgba(255,255,255,.22);box-shadow:0 8px 24px rgba(18,3,24,.36);text-decoration:none;transition:transform .2s cubic-bezier(.16,1,.3,1),background-color .2s ease}
+.brand-link:hover{background:var(--brand-bright);transform:translateY(-1px)}
+.brand-logo{display:block;height:40px;width:auto;border-radius:6px}
+.mast nav{display:flex;align-items:center;gap:clamp(16px,2.4vw,30px)}
+.mast nav a{color:var(--ink);font-weight:600;font-size:15px;padding:10px 0;text-decoration:none;opacity:.9;transition:opacity .2s ease,color .2s ease}
+.mast nav a:hover{opacity:1;color:var(--accent)}
 .act{margin-block:48px;max-width:640px}
 .act h1,.act h2{font-size:clamp(38px,7vw,72px)}
 .act p{margin-top:18px!important;font-size:19px;line-height:1.5;color:var(--muted)}
 .act .actions{margin-top:26px}
-#foto{display:block;width:min(100%,520px);height:auto;margin:auto}
+#foto{display:flex;flex-direction:column;align-items:center;gap:14px;width:min(100%,460px);margin:24px auto}
+#foto img{display:block;width:78%;height:auto}
+#foto img[data-l="acai"]{width:84%}
+#foto img[data-l="cup"]{width:88%}
 #layers,#tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:14px 28px}
 #layers b{display:block;font:700 18px/1.2 var(--font-display)}
 #layers span{color:var(--muted);font-size:15px}
@@ -47,48 +75,133 @@ body{margin:0;max-width:none;color:var(--ink);font-family:var(--font-sans);line-
 .live #layers,.live #tags{display:block}
 .live #layers li,.live #tags li{position:absolute;z-index:2;margin:0;white-space:nowrap}
 .live #layers li{transform:translateY(-50%)}
-.live #a1{top:50%;transform:translateY(-50%);width:calc(var(--u)*640)}
-.live #a1 h1{font-size:calc(var(--u)*92)}
+.live #a1{top:50%;transform:translateY(-50%);width:calc(var(--u)*580)}
+.live #a1 h1{font-size:calc(var(--u)*88)}
 .live #a2{top:50%;transform:translateY(-50%);width:calc(var(--u)*390)}
 .live #a2 h2{font-size:calc(var(--u)*62)}
 .live #a3{top:50%;transform:translateY(-50%);width:calc(var(--u)*430)}
 .live #a3 h2{font-size:calc(var(--u)*78)}
-.live #a4{left:0;right:0;max-width:none;top:calc(var(--u)*88);text-align:center}
+.live #a4{left:0;right:0;max-width:none;top:calc(var(--u)*78);text-align:center}
 .live #a4 h2{font-size:calc(var(--u)*76)}
 .live #a4 .actions{justify-content:center;margin-top:18px}
-.live #tags li{writing-mode:vertical-rl;transform:translate(-50%,-100%) rotate(180deg);font-size:max(14px,calc(var(--u)*16))}
+.live #tags li{transform:translate(-50%,-100%);font-family:var(--font-display);font-weight:700;font-size:max(15px,calc(var(--u)*18));letter-spacing:-.01em;color:var(--ink)}
+#lineup-note{margin:24px auto 0;max-width:58ch;text-align:center;color:var(--muted);font-size:17px;line-height:1.5}
+.live #lineup-note{position:absolute;z-index:3;left:24px;right:24px;bottom:calc(var(--u)*26);margin:0 auto;max-width:74ch;text-wrap:balance;font-size:max(14px,calc(var(--u)*17));color:var(--muted);text-shadow:0 1px 12px rgba(10,3,16,.9)}
 .live #cue{display:block;position:absolute;z-index:2;bottom:22px;left:calc(var(--u)*84);color:var(--muted);font-size:15px}
 
 .wrap{max-width:1160px;margin-inline:auto}
-.wrap h2{font-family:var(--font-display);font-size:clamp(36px,5.4vw,68px);line-height:1.04;letter-spacing:-.025em;font-weight:800;margin:0 0 .6em;text-wrap:balance}
-#fama,#historia,#visita{padding-block:clamp(72px,11vw,150px)}
-.proof{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(36px,7vw,100px);align-items:start}
-.score{font:800 clamp(130px,23vw,290px)/.82 var(--font-display);letter-spacing:-.06em;color:var(--accent);margin:0}
-.proof small{display:block;color:var(--muted);font-size:16px;line-height:1.5;margin-top:22px}
-.proof blockquote{margin:0 0 36px;padding:0;border:0;background:none;font:700 clamp(22px,2.6vw,32px)/1.3 var(--font-display);color:var(--ink)}
-.proof cite{display:block;margin-top:10px;font:400 16px/1.4 var(--font-sans);color:var(--muted);font-style:normal}
-.rank{border-top:1px solid var(--border);padding-top:24px;margin:0;font-size:18px;line-height:1.55}
-#historia{position:relative;overflow:hidden;background:var(--surface)}
-#historia p{max-width:58ch;font-size:clamp(19px,1.8vw,23px);line-height:1.55}
-#mar{display:block;width:100%;height:auto;margin-top:48px;color:var(--accent)}
-.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px clamp(36px,7vw,100px)}
-.visit address{font-style:normal;font-size:20px;line-height:1.55;margin-bottom:26px}
-.hours{margin:0;font-size:19px}
-.hours div{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid var(--border)}
-.hours dt{font-weight:400}.hours dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums}
-#fim{padding:28px 24px 40px;text-align:center;color:var(--muted);font-size:15px}
+.wrap h2{font-family:var(--font-display);font-size:clamp(34px,5vw,64px);line-height:1.04;letter-spacing:-.03em;font-weight:800;margin:0 0 .75em;text-wrap:balance}
+#fama,#galeria,#sabores,#visita{padding-block:clamp(84px,12vw,156px)}
+#fama{background:var(--bg)}
+.proof{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(40px,7vw,108px);align-items:start}
+.score{font:800 clamp(92px,13vw,156px)/.88 var(--font-display);letter-spacing:-.04em;color:var(--accent);margin:0;font-variant-numeric:tabular-nums}
+.proof small{display:block;color:var(--muted);font-size:15px;line-height:1.55;margin-top:20px;max-width:34ch}
+.proof blockquote{margin:0 0 38px;padding:0;border:0;background:none;font:700 clamp(21px,2.4vw,30px)/1.32 var(--font-display);letter-spacing:-.015em;color:var(--ink);max-width:28ch}
+.proof cite{display:block;margin-top:10px;font:400 15px/1.4 var(--font-sans);color:var(--muted);font-style:normal}
+.rank{border-top:1px solid var(--border);padding-top:24px;margin:0;font-size:17px;line-height:1.6;color:var(--muted);max-width:48ch}
+.rank strong{color:var(--ink)}
+.awards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:52px;padding-top:42px;border-top:1px solid var(--border)}
+.award-card{padding:24px 24px 26px;border-radius:18px;background:var(--surface);border:1px solid rgba(255,255,255,.18);display:flex;flex-direction:column;gap:8px}
+.award-year{display:inline-flex;align-self:flex-start;padding:4px 11px;border-radius:999px;background:var(--brand);border:1px solid rgba(255,255,255,.22);color:var(--accent);font:800 12px/1 var(--font-display);letter-spacing:.06em;text-transform:uppercase}
+.award-card h3{margin:4px 0 0;font:800 22px/1.2 var(--font-display);letter-spacing:-.02em;color:var(--ink)}
+.award-card p{margin:0;font-size:15.5px;line-height:1.5;color:var(--muted)}
+.award-card a{color:#FFFFFF;font-weight:700}
+
+#galeria{background:linear-gradient(180deg,var(--brand-deep) 0%,var(--brand) 100%);border-block:1px solid rgba(255,255,255,.14)}
+.gal-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.gal-head h2{margin-bottom:.25em}
+.gal-head p{margin:0;color:rgba(255,255,255,.9);font-size:18px;max-width:46ch}
+.gal-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.gal-card{position:relative;display:block;border-radius:18px;overflow:hidden;background:var(--surface);border:1px solid rgba(255,255,255,.2);box-shadow:0 16px 40px rgba(24,4,28,.28);aspect-ratio:4/5;padding:0;cursor:pointer;text-align:left;font-family:inherit;transition:transform .28s cubic-bezier(.16,1,.3,1),box-shadow .28s ease}
+.gal-card:hover{transform:translateY(-4px);box-shadow:0 24px 48px rgba(24,4,28,.4)}
+.gal-card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s cubic-bezier(.16,1,.3,1)}
+.gal-card:hover img{transform:scale(1.04)}
+.gal-card figcaption,.gal-cap{position:absolute;inset:auto 0 0 0;padding:42px 18px 16px;background:linear-gradient(to top,rgba(24,4,28,.88) 0%,rgba(24,4,28,.45) 55%,transparent 100%);color:#FFFFFF;display:flex;flex-direction:column;gap:2px}
+.gal-cap strong{font:700 17px/1.25 var(--font-display);letter-spacing:-.01em}
+.gal-cap span{font-size:13px;color:rgba(255,255,255,.82)}
+.gal-card.span-3{grid-column:span 3;aspect-ratio:5/4}
+.gal-card.span-2{grid-column:span 2;aspect-ratio:4/5}
+.gal-card img.face{object-position:center 22%}
+.gal-card img.cestinha{object-position:center 60%}
+.gal-card img.cup{object-position:center 46%}
+.gal-foot{margin-top:28px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:15px;color:rgba(255,255,255,.86)}
+.gal-foot a{color:#FFFFFF;font-weight:700}
+
+#lightbox{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(16,4,20,.92);backdrop-filter:blur(8px)}
+#lightbox.open{display:flex}
+.lb-box{position:relative;max-width:min(92vw,760px);max-height:90vh;display:flex;flex-direction:column;gap:12px;align-items:center}
+#lb-img{max-width:100%;max-height:76vh;border-radius:16px;border:1px solid rgba(255,255,255,.18);box-shadow:0 24px 64px rgba(0,0,0,.55);object-fit:contain}
+.lb-bar{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;color:#FFFFFF;font-size:15px}
+.lb-bar a{color:var(--accent);font-weight:700}
+#lb-close{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:var(--brand);color:#FFFFFF;font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
+#lb-close:hover{background:var(--brand-bright)}
+#ice-trail{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
+@media(hover:none),(pointer:coarse){#ice-trail{display:none}}
+
+#sabores{position:relative;overflow:hidden;background:var(--surface)}
+.sab-head{max-width:680px;margin-bottom:48px}
+.sab-head h2{margin-bottom:.3em}
+.sab-head p{margin:0;color:var(--muted);font-size:clamp(18px,1.6vw,21px);line-height:1.55}
+.sab-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.sab-card{display:flex;flex-direction:column;border-radius:20px;overflow:hidden;background:#441350;border:1px solid rgba(255,255,255,.18);box-shadow:0 16px 36px rgba(32,6,38,.24)}
+.sab-media{aspect-ratio:4/3;overflow:hidden;background:var(--bg)}
+.sab-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s cubic-bezier(.16,1,.3,1)}
+.sab-card:hover .sab-media img{transform:scale(1.04)}
+.sab-media img.pos-cestinha{object-position:center 60%}
+.sab-media img.pos-cup{object-position:center 46%}
+.sab-body{padding:24px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.sab-tag{display:inline-flex;align-self:flex-start;padding:4px 12px;border-radius:999px;background:rgba(141,51,141,.42);border:1px solid rgba(255,255,255,.18);color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.sab-body h3{margin:2px 0 0;font:800 24px/1.15 var(--font-display);letter-spacing:-.02em;color:var(--ink)}
+.sab-body p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.55}
+.sab-list{list-style:none;margin:8px 0 0;padding:12px 0 0;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;gap:8px}
+.sab-list li{font-size:13px;font-weight:500;color:#FFFFFF;background:rgba(255,255,255,.08);padding:5px 10px;border-radius:8px}
+.sab-steps{margin-top:42px;padding:28px 30px;border-radius:20px;background:#8D338D;border:1px solid rgba(255,255,255,.22);display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.sab-step{display:flex;flex-direction:column;gap:6px}
+.sab-num{font:800 13px/1 var(--font-display);color:var(--accent);letter-spacing:.08em;text-transform:uppercase}
+.sab-step strong{font:700 19px/1.25 var(--font-display);color:var(--ink)}
+.sab-step span{color:var(--muted);font-size:15px;line-height:1.5}
+.sab-actions{margin-top:32px}
+#visita{background:var(--bg)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:44px clamp(40px,7vw,108px);align-items:start}
+.visit address{font-style:normal;font-size:20px;line-height:1.6;margin-bottom:28px;color:var(--ink)}
+.hours{margin:0;font-size:18px}
+.hours div{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid var(--border)}
+.hours div:first-child{border-top:1px solid var(--border)}
+.hours dt{font-weight:400;color:var(--muted)}.hours dd{margin:0;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+#fim{padding:40px 24px 52px;background:#3A1044;border-top:1px solid rgba(255,255,255,.16);text-align:center;color:var(--muted);font-size:14px}
+.fim-inner{max-width:1160px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:14px}
+.fim-logo{height:48px;width:auto;border-radius:10px;border:1px solid rgba(255,255,255,.18);background:var(--brand);padding:4px 8px}
 
 @media(max-width:820px){
-.live .act{left:22px;right:22px;width:auto!important;max-width:none}
+.band{padding-block:clamp(60px,14vw,92px);padding-inline:20px}
+.btn{min-height:46px;padding:12px 22px}
+.brand-logo{height:32px}
+.brand-link{padding:5px 9px;border-radius:11px}
+.live .mast{padding:14px 20px}
+.mast nav a:not(:last-child){display:none}
+.live .act{left:20px;right:20px;width:auto!important;max-width:none}
 .live #a1,.live #a2,.live #a3,.live #a4{top:74px;transform:none}
-.live #a1 h1{font-size:clamp(36px,11vw,58px)}
-.live #a2 h2,.live #a3 h2,.live #a4 h2{font-size:clamp(32px,9.6vw,52px)}
-.live .act p{font-size:17px;margin-top:12px!important}
+.live #a1 h1{font-size:clamp(34px,9.8vw,52px)}
+.live #a2 h2,.live #a3 h2,.live #a4 h2{font-size:clamp(29px,8.4vw,44px)}
+.live #a4 .actions{margin-top:12px}
+.live .act p{font-size:16px;margin-top:12px!important}
 .live .act .actions{margin-top:16px}
-.live #layers b{font-size:16px}.live #layers span{font-size:14px}
-.live #tags li{writing-mode:horizontal-tb;transform:translateX(-50%);font-size:15px}
+.live #layers li{white-space:normal;max-width:150px}
+.live #layers b{font-size:15px}.live #layers span{font-size:13px}
+.live #tags li{writing-mode:horizontal-tb;transform:translateX(-50%);font-size:13.5px}
+.live #lineup-note{bottom:14px;left:18px;right:18px;font-size:12.5px;line-height:1.35}
 .live #cue{display:none}
 .proof,.visit{grid-template-columns:1fr}
+.sab-grid,.sab-steps,.awards{grid-template-columns:1fr}
+.gal-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+.gal-card.span-3,.gal-card.span-2{grid-column:span 1;aspect-ratio:4/5}
+.gal-card.span-3:first-child{grid-column:span 2;aspect-ratio:4/3}
+.gal-cap{padding:26px 12px 11px}
+.gal-cap strong{font-size:14.5px}
+.gal-cap span{font-size:12px}
+.gal-card img.cestinha{object-position:center 66%}
+#lb-close{top:10px;right:10px}
+.lb-bar{flex-direction:column;align-items:flex-start;gap:6px;font-size:14px}
 }
 
 </style>
@@ -96,22 +209,28 @@ body{margin:0;max-width:none;color:var(--ink);font-family:var(--font-sans);line-
 <body>
 <main>
 <div id="story"><div id="stage">
-  <header class="mast"><b>Magias da Ilha</b><a href="#visita">Visitar</a></header>
+  <header class="mast"><a class="brand-link" href="#story" aria-label="Magias da Ilha — início"><img class="brand-logo" src="img/logo-magias.jpg" alt="Magias da Ilha Sorvetes e Açaí"></a><nav aria-label="Principal"><a href="#fama">Avaliações</a><a href="#galeria">Fotos</a><a href="#sabores">Cardápio</a><a href="#visita">Visitar</a></nav></header>
   <canvas id="cv" aria-hidden="true"></canvas>
   <section class="act" id="a1">
-    <h1>Parada obrigatória na Armação.</h1>
-    <p>Açaí gelado, coberto do seu jeito, na pracinha pertinho do mar.</p>
+    <h1>Açaí e sorvete, do seu jeito.</h1>
+    <p>Açaí gelado, sorvete e cestinha — montado do seu jeito, na pracinha pertinho do mar.</p>
     <div class="actions"><a class="btn primary" href="https://maps.google.com/?cid=15251974132702033566">Como chegar</a><a class="btn" href="https://www.instagram.com/magiasdailha4/">Instagram</a></div>
   </section>
-  <img id="foto" alt="Copo de açaí separado em camadas: marshmallow com chocolate, leite em pó, granola, açaí e copo." src="img/hero.jpg">
+  <div id="foto" aria-label="Copo de açaí separado em camadas: creme de avelã, leite em pó, morangos frescos, açaí cremoso e copo.">
+    <img data-l="top" src="img/layer-hazelnut-opt.png" alt="Creme de avelã">
+    <img data-l="milk" src="img/layer-milk-opt.png" alt="Leite em pó">
+    <img data-l="straw" src="img/layer-straw-opt.png" alt="Morangos frescos fatiados">
+    <img data-l="acai" src="img/layer-acai-opt.png" alt="Açaí cremoso">
+    <img data-l="cup" src="img/layer-cup-opt.png" alt="Copo">
+  </div>
   <section class="act" id="a2">
     <h2>A mágica quem monta é você.</h2>
     <p>Aqui é self-service. Você escolhe cada camada e para quando quiser.</p>
   </section>
   <ul id="layers">
-    <li><b>Marshmallow e chocolate</b><span>pra quem não economiza</span></li>
+    <li><b>Creme de avelã</b><span>cremoso e generoso</span></li>
     <li><b>Leite em pó</b><span>o clássico</span></li>
-    <li><b>Granola</b><span>a parte crocante</span></li>
+    <li><b>Morangos frescos</b><span>fatiados na hora</span></li>
     <li><b>Açaí</b><span>onde tudo começa</span></li>
     <li><b>Copo</b><span>ou casquinha</span></li>
   </ul>
@@ -123,7 +242,8 @@ body{margin:0;max-width:none;color:var(--ink);font-family:var(--font-sans);line-
     <h2>Qual é o seu?</h2>
     <div class="actions"><a class="btn primary" href="#visita">Vem montar o seu</a></div>
   </section>
-  <ul id="tags"><li>Puro</li><li>Com granola</li><li>Completo</li><li>Com leite em pó</li></ul>
+  <ul id="tags"><li>Frutas tropicais</li><li>Ninho e vermelhas</li><li>O completo</li><li>Crocante e paçoca</li></ul>
+  <p id="lineup-note">A sua vontade e criatividade é quem manda na montagem — misture os ingredientes do seu jeito.</p>
   <div id="cue">Role para abrir o copo</div>
 </div></div>
 
@@ -134,19 +254,141 @@ body{margin:0;max-width:none;color:var(--ink);font-family:var(--font-sans);line-
     <div>
       <blockquote>“O Açaí é premiado o melhor de Floripa!”<cite>Cristine Rodrigues, no Google</cite></blockquote>
       <blockquote>“Sempre que vou até a armação a parada é obrigatória.”<cite>Bruna Zimmermann, no Google</cite></blockquote>
-      <p class="rank"><strong>2º lugar em novembro de 2026</strong> entre as sorveterias e casas de açaí de Florianópolis que mais ganharam avaliações no mês, no <a href="https://wepede.com.br/blog/2026-11/florianopolis/sorveteria-acai">ranking do Wepede</a>.</p>
     </div>
+  </div>
+  <div class="awards" aria-label="Prêmios e reconhecimentos">
+    <article class="award-card">
+      <span class="award-year">Destaque · 2025</span>
+      <h3>Floripa Mil Grau</h3>
+      <p>Nomeado entre os melhores estabelecimentos de açaí de Florianópolis pelo <strong>Floripa Mil Grau</strong> em 2025.</p>
+    </article>
+    <article class="award-card">
+      <span class="award-year">1º lugar · 2024</span>
+      <h3>Categoria Sorveteria</h3>
+      <p>Nomeado <strong>empresa destaque em primeiro lugar</strong> na categoria Sorveteria em 2024, realização da <strong>Agência Midaz</strong>.</p>
+    </article>
+    <article class="award-card">
+      <span class="award-year">2º lugar · Nov/2026</span>
+      <h3>Ranking Wepede</h3>
+      <p>Entre as sorveterias e casas de açaí de Florianópolis que mais ganharam avaliações no mês, no <a href="https://wepede.com.br/blog/2026-11/florianopolis/sorveteria-acai" target="_blank" rel="noopener">ranking do Wepede</a>.</p>
+    </article>
   </div>
 </div></section>
 
-<section class="band" id="historia"><div class="wrap">
-  <h2>Uma pracinha, o mar e um copo de açaí.</h2>
-  <p>A Armação do Pântano do Sul começou em 1772, em volta da capela de Sant’Anna. Hoje a vila ainda se encontra na pracinha, e é ali que a Magias da Ilha serve açaí e sorvete para quem mora, para quem chega e para quem volta da praia com sal no cabelo.</p>
-  <svg id="mar" viewBox="0 0 1160 190" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true">
-    <path d="M730 110a90 90 0 0 1 180 0" fill="currentColor" stroke="none"/>
-    <path d="M2 110H1158M60 136q18-12 36 0t36 0 36 0 36 0M420 150q18-12 36 0t36 0 36 0M740 138q18-12 36 0t36 0 36 0 36 0M960 166q18-12 36 0t36 0 36 0M210 178q18-12 36 0t36 0"/>
-    <path d="M150 110V62l32-26 32 26v48M182 36V14M174 21h16M174 110V88a8 8 0 0 1 16 0v22M214 74h72v36"/>
-  </svg>
+<section class="band" id="galeria"><div class="wrap">
+  <div class="gal-head">
+    <div>
+      <h2>O roxinho mais famoso da ilha.</h2>
+      <p>Fotos reais da loja, dos copos e da praia da Armação direto do nosso Instagram.</p>
+    </div>
+    <a class="btn primary" href="https://www.instagram.com/magiasdailha4/" target="_blank" rel="noopener">Seguir @magiasdailha4</a>
+  </div>
+  <div class="gal-grid">
+    <button type="button" class="gal-card span-3" data-src="img/ig-4-roxinho.jpg" data-cap="O roxinho mais famoso da ilha — em frente à loja na Armação" data-href="https://www.instagram.com/p/DFX0pAjR_9N/" aria-label="Ampliar foto: O roxinho mais famoso da ilha">
+      <img class="cup" src="img/ig-4-roxinho.jpg" alt="Copo roxo da Magias da Ilha com açaí cremoso em frente à fachada de madeira da loja" loading="lazy">
+      <span class="gal-cap"><strong>O roxinho mais famoso</strong><span>Fachada na Armação</span></span>
+    </button>
+    <button type="button" class="gal-card span-3" data-src="img/ig-5-praia.jpg" data-cap="Açaí com vista para a praia da Armação do Pântano do Sul" data-href="https://www.instagram.com/p/C2ABuUWLfxo/" aria-label="Ampliar foto: Açaí na praia da Armação">
+      <img class="cup" src="img/ig-5-praia.jpg" alt="Copo transparente de açaí Magias da Ilha com chocolate, canudinho e a praia da Armação ao fundo" loading="lazy">
+      <span class="gal-cap"><strong>Açaí pé na areia</strong><span>Praia da Armação</span></span>
+    </button>
+    <button type="button" class="gal-card span-2" data-src="img/ig-2-copo.jpg" data-cap="Copo caprichado com granola, paçoca e canudinho de wafer" data-href="https://www.instagram.com/p/DURBGPQEaQA/" aria-label="Ampliar foto: Copo com granola e paçoca">
+      <img class="cup" src="img/ig-2-copo.jpg" alt="Copo roxo Magias da Ilha servido no balcão com açaí, granola, paçoca e canudinho" loading="lazy">
+      <span class="gal-cap"><strong>Do seu jeito</strong><span>Granola, paçoca e wafer</span></span>
+    </button>
+    <button type="button" class="gal-card span-2" data-src="img/ig-3-cestinha.jpg" data-cap="Cestinha de sorvete na frente da Magias da Ilha" data-href="https://www.instagram.com/p/DVJqTGlEQ2h/" aria-label="Ampliar foto: Cestinha na frente da loja">
+      <img class="cestinha" src="img/ig-3-cestinha.jpg" alt="Cliente sorrindo com cestinha de sorvete em frente ao letreiro de madeira da Magias da Ilha" loading="lazy">
+      <span class="gal-cap"><strong>Cestinha &amp; sorvetes</strong><span>Na pracinha da vila</span></span>
+    </button>
+    <button type="button" class="gal-card span-2" data-src="img/ig-1-loja.jpg" data-cap="Nosso cantinho roxo dentro da loja na Armação" data-href="https://www.instagram.com/p/DXJwBSDiE7-/" aria-label="Ampliar foto: Dentro da loja Magias da Ilha">
+      <img class="face" src="img/ig-1-loja.jpg" alt="Jovem segurando copo roxo da Magias da Ilha em frente à parede roxa com logo em 3D" loading="lazy">
+      <span class="gal-cap"><strong>Nosso cantinho</strong><span>Self-service na Armação</span></span>
+    </button>
+  </div>
+  <div class="gal-foot">
+    <span>Clique em qualquer foto para ampliar.</span>
+    <a href="https://www.instagram.com/magiasdailha4/" target="_blank" rel="noopener">Ver mais no Instagram &rarr;</a>
+  </div>
+</div></section>
+
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Visualização da foto">
+  <div class="lb-box">
+    <button type="button" id="lb-close" aria-label="Fechar foto">&times;</button>
+    <img id="lb-img" src="" alt="">
+    <div class="lb-bar"><span id="lb-cap"></span><a id="lb-link" href="#" target="_blank" rel="noopener">Abrir no Instagram</a></div>
+  </div>
+</div>
+
+<section class="band" id="sabores"><div class="wrap">
+  <div class="sab-head">
+    <h2>Açaí, sorvete e tudo do seu jeito.</h2>
+    <p>A Magias da Ilha não é só açaí: temos sorvetes gelados, cestinha crocante de waffle e balcão self-service para você combinar tudo como quiser.</p>
+  </div>
+  <div class="sab-grid">
+    <article class="sab-card">
+      <div class="sab-media"><img class="pos-cup" src="img/ig-2-copo.jpg" alt="Copo roxo da Magias da Ilha com açaí cremoso, granola e paçoca" loading="lazy"></div>
+      <div class="sab-body">
+        <span class="sab-tag">Açaí</span>
+        <h3>Açaí self-service</h3>
+        <p>Nosso famoso roxinho, cremoso e bem gelado, para montar camada por camada no copo ou na casquinha.</p>
+        <ul class="sab-list">
+          <li>Copo</li>
+          <li>Casquinha</li>
+          <li>Puro ou completo</li>
+        </ul>
+      </div>
+    </article>
+    <article class="sab-card">
+      <div class="sab-media"><img class="pos-cestinha" src="img/ig-3-cestinha.jpg" alt="Cestinha de sorvete servida em frente à Magias da Ilha" loading="lazy"></div>
+      <div class="sab-body">
+        <span class="sab-tag">Sorvetes</span>
+        <h3>Sorvetes &amp; cestinhas</h3>
+        <p>Para quem prefere sorvete ou quer misturar com açaí: bolas geladas no copinho, na casquinha ou na cestinha crocante.</p>
+        <ul class="sab-list">
+          <li>Cestinha de waffle</li>
+          <li>Casquinha</li>
+          <li>Copinho</li>
+        </ul>
+      </div>
+    </article>
+    <article class="sab-card">
+      <div class="sab-media"><img class="pos-cup" src="img/ig-5-praia.jpg" alt="Copo de açaí com cobertura de chocolate, paçoca e canudinho de wafer" loading="lazy"></div>
+      <div class="sab-body">
+        <span class="sab-tag">Montagem livre</span>
+        <h3>Coberturas &amp; crocantes</h3>
+        <p>Você decide o ponto certo de doce, fruta e crocância — finalize cada combinação do seu jeito.</p>
+        <ul class="sab-list">
+          <li>Frutas frescas</li>
+          <li>Granola &amp; paçoca</li>
+          <li>Leite em pó</li>
+          <li>Creme de avelã</li>
+          <li>Caldas &amp; confeitos</li>
+          <li>Wafer</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+  <div class="sab-steps" aria-label="Como montar seu pedido">
+    <div class="sab-step">
+      <span class="sab-num">Passo 01</span>
+      <strong>Escolha sua base</strong>
+      <span>Só açaí, só sorvete ou os dois juntos no mesmo copo ou cestinha.</span>
+    </div>
+    <div class="sab-step">
+      <span class="sab-num">Passo 02</span>
+      <strong>Capriche nas camadas</strong>
+      <span>Adicione frutas, crocantes, leite em pó, caldas e canudinho de wafer à vontade.</span>
+    </div>
+    <div class="sab-step">
+      <span class="sab-num">Passo 03</span>
+      <strong>Aproveite na Armação</strong>
+      <span>Curta ali mesmo na loja ou leve para a praia a poucos passos dali.</span>
+    </div>
+  </div>
+  <div class="actions sab-actions">
+    <a class="btn primary" href="#visita">Ver endereço e horários</a>
+    <a class="btn brand" href="https://www.instagram.com/magiasdailha4/" target="_blank" rel="noopener">Novidades no Instagram</a>
+  </div>
 </div></section>
 
 <section class="band" id="visita"><div class="wrap">
@@ -157,129 +399,634 @@ body{margin:0;max-width:none;color:var(--ink);font-family:var(--font-sans);line-
     <dl class="hours"><div><dt>Segunda a sexta</dt><dd>10h às 18h</dd></div><div><dt>Sábado</dt><dd>10h às 20h</dd></div><div><dt>Domingo</dt><dd>10h às 19h</dd></div></dl>
   </div>
 </div></section>
-<footer id="fim">Magias da Ilha, Armação. Imagens ilustrativas. Confira o horário no Instagram antes de sair.</footer>
+<footer id="fim"><div class="fim-inner"><img class="fim-logo" src="img/logo-magias.jpg" alt="Magias da Ilha Sorvetes e Açaí"><p style="margin:0">Magias da Ilha, Armação. Ilustração do açaí em camadas para demonstração; fotos da galeria reais do <a href="https://www.instagram.com/magiasdailha4/" target="_blank" rel="noopener">@magiasdailha4</a>. Confira o horário antes de sair.</p></div></footer>
+<canvas id="ice-trail" aria-hidden="true"></canvas>
 
 </main>
 <script>
 (function(){
-const $=id=>document.getElementById(id),story=$("story"),stage=$("stage"),cv=$("cv"),img=$("foto"),ctx=cv.getContext("2d");
-const BG="#160A1F",BG0="rgba(22,10,31,0)",AC="#FFB23E";
+const $=id=>document.getElementById(id),story=$("story"),stage=$("stage"),cv=$("cv"),ctx=cv.getContext("2d");
+const BG="#4B1659",BG0="rgba(75,22,89,0)",AC="#FFBD3B";
 if(!ctx||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
-// Contornos das camadas na foto (864x1152), pares x,y em base 36
-const OUT={
-top:"7s497z40863y8d3x8k3x8r3p8y3k953f9c3d9j3d9q3e9x3ja439ab34ai32ap31aw2zb32yba2ybh36bo39bv3ac23ac93bcg36cn2zcu2xd12xd82zdf34dm3bdt3ke03ce73aee3bel3des3fez3hf63lfd41fk40fr41fy42g547g649g658g55afy5efr5pfk55fd4yf65oez60es63el65ee67e769e069dt66dm67df5yd85ld168cu6bcn5lcg63c96gc26hbv6gbo6fbh6fba6fb36daw68ap65ai67ab6aa46d9x6e9q649j659c6495618y5z8r5w8k5p8d5n865p7z5q7s53",
-milk:"7o9n7v8z828u898t8g8r8n8o8u8i918998899f8d9m899t87a084a77vae7tal7sas7saz7rb67nbd7lbk7hbr7fby7fc57gcc7icj7jcq7mcx7od47rdb7udi7sdp7vdw81e385ea8aeh88eo8bev8cf28df98ffg8lfn8rfu8vg19bg89bg99bg99og89pg19tfu9ufn9xfga0f9acf2afevageoaiehajeaale3amdwandpandiandbald4ancxatcqaxcjawccavc5avbyaubrarbkasbdasb6ayazauasatalaraeapa7ala0al9tak9mai9fai98ah91am8uaf8na88gac899w829v7v9v7o9s",
-gran:"7sd37zcy86cx8dcu8kcg8rcc8ycb95cb9ccg9jce9qc99xc2a4bxabbwaic3apbxawbxb3c3bac2bhc4boc1bvbyc2bwc9bwcgc1cnc4cubvd1bud8btdfbvdmbydtcae0cae7c8eeccelc9esc6ezc9f6cffdcqfkctfrcxfyctg5d2g7d7g7e2g5e6fye8freifkenfdeqf6enezeoeseyeleyeeexe7f2e0f0dtezdmf5dff6d8f7d1f7cuf5cnfacgf9c9f7c2f7bvf7bofbbhfabaf7b3f8awf8apf7aif6abf4a4f69xf39qf19jez9cez95et8yeq8rep8keq8den86ed7zea7se0",
-acai:"7ijb7pj27wir83hw8ahr8hhk8ohh8vhf92hb99h89ggy9ngs9ugoa1gia8gfafgfamgfatggb0ggb7gebegdblgcbsgcbzgcc6gdcdgackg5crg5cyg6d5ghdcgidjgkdqgmdxgne4grebgteiguepguewgxf3h4fahefhhqfohtfvi4g2ibg9jbggjhgjjjgjjpggjwg9kbg2kgfvknfoknfhktfal3f3lcewldeplaeil8ebl9e4lddxlfdqlddjlhdclcd5lfcylhcrlhcklkcdlnc6lpbzlpbslpbllnbelkb7lib0liatlfamlfaflfa8lfa1le9ulb9nl99gl799l492l38vl78ol88hl68akw83kn7wkh7pki7ikb",
-cup:"7bno7ind7pn87wn483n08amx8hmv8omt8vmr92mp99mo9gmm9nml9umka1mja8miafmhammhatmgb0mgb7mfbemfblmfbsmebzmec6mecdmfckmfcrmfcymfd5mgdcmgdjmhdqmidxmje4mkebmleimmepmnewmpf3mqfamsfhmvfomxfvn0g2n3g9n7ggndgnnmgno1ggoag9p5g2qlfvs2fosqfhsxfat2f3t6ewt9eptbeiteebtge4thdxtjdqtkdjtmdctnd5tncytocrtpcktpcdtpc6tqbztqbstqbltpbetpb7tpb0toattnamtnaftma8tka1tj9uti9ntg9gte99tb92t98vt58ot28hsx8asq83rv7wqe7poy7ioa7bo0"};
-// n: centro na foto; y,s: posição e escala no copo montado
-const L={top:{n:170,y:672,s:.52},milk:{n:330,y:712,s:.6},gran:{n:490,y:752,s:.74},acai:{n:735,y:860,s:.96},cup:{n:938,y:938,s:1}};
-const ORDER=["cup","acai","front","gran","milk","top"],LAB=[170,330,490,690,940];
-const spr={},tmp=document.createElement("canvas"),tx=tmp.getContext("2d");tmp.width=864;tmp.height=1152;
+
+// 5 camadas independentes geradas em PNG transparente (sem recorte por polígono)
+const SRC={
+  cup:"img/layer-cup-opt.png",
+  acai:"img/layer-acai-opt.png",
+  straw:"img/layer-straw-opt.png",
+  milk:"img/layer-milk-opt.png",
+  top:"img/layer-hazelnut-opt.png",
+  v0:"img/cup-tropical-opt.png",
+  v1:"img/cup-ninho-opt.png",
+  v3:"img/cup-pacoca-opt.png",
+  logo:"img/logo-magias.jpg",
+  cone:"img/fall-cone-opt.png",
+  bowl:"img/fall-cestinha-opt.png"
+};
+const READY_CUP={0:"v0",1:"v1",3:"v3"};
+// Dimensões lógicas e posições: y = montado no copo; n = aberto no scroll (gaps iguais sem sobreposição); w = largura base
+const L={
+  top:  {n:110,  y:565, w:315, s:.82},
+  milk: {n:350,  y:625, w:355, s:.86},
+  straw:{n:612,  y:678, w:395, s:.88},
+  acai: {n:1017, y:790, w:412, s:.97},
+  cup:  {n:1499, y:895, w:430, s:1.00}
+};
+const ORDER=["cup","acai","front","straw","milk","top"];
+const LAB=[L.top.n,L.milk.n,L.straw.n,L.acai.n,L.cup.n];
+const VAR=[["acai"],["acai","straw"],["acai","straw","milk","top"],["acai","milk"]];
+
+const imgs={},spr={},tmp=document.createElement("canvas"),tx=tmp.getContext("2d");
 const clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),lerp=(a,b,t)=>a+(b-a)*t;
 const ramp=(s,a,b)=>{const t=clamp((s-a)/(b-a),0,1);return t*t*(3-2*t)};
 const mix=(a,b,t)=>({X:lerp(a.X,b.X,t),Y:lerp(a.Y,b.Y,t),k:lerp(a.k,b.k,t),f:lerp(a.f,b.f,t)});
 let W=1,H=1,u=1,mob=false,A,slots=[],sm=0,born=0,ready=false,visible=true,raf=0;
 
-function sprite(name,front){
-  const c=document.createElement("canvas");c.width=864;c.height=1152;
-  const g=c.getContext("2d"),p=OUT[name];g.beginPath();
-  for(let i=0;i<p.length;i+=4){const x=parseInt(p.slice(i,i+2),36),y=parseInt(p.slice(i+2,i+4),36);i?g.lineTo(x,y):g.moveTo(x,y)}
-  g.closePath();g.clip();
-  if(front){g.beginPath();g.rect(0,852,864,300);g.ellipse(432,852,158,43,0,0,Math.PI*2);g.clip("evenodd")}
-  g.drawImage(img,0,0,864,1152);return c;
+function makeFrontRim(cupImg){
+  const w=cupImg.naturalWidth,h=cupImg.naturalHeight;
+  const c=document.createElement("canvas");c.width=w;c.height=h;
+  const g=c.getContext("2d");
+  // Coordenadas medidas nos pixels reais do copo (820x779): borda larga em y=0.293, lábio frontal em y=0.526
+  g.beginPath();
+  g.moveTo(w,h*0.293);
+  g.ellipse(w*0.5,h*0.293,w*0.492,h*0.233,0,0,Math.PI,false);
+  g.lineTo(0,h);
+  g.lineTo(w,h);
+  g.closePath();
+  g.clip();
+  g.drawImage(cupImg,0,0,w,h);
+  return c;
 }
+
 function size(){
   W=stage.clientWidth;H=stage.clientHeight;mob=innerWidth<=820;
   u=mob?1:Math.min(innerWidth/1440,innerHeight/810);
   document.documentElement.style.setProperty("--u",u+"px");
-  const d=Math.min(devicePixelRatio||1,2);cv.width=Math.round(W*d);cv.height=Math.round(H*d);ctx.setTransform(d,0,0,d,0,0);
+  const d=Math.min(devicePixelRatio||1,2);
+  cv.width=Math.round(W*d);cv.height=Math.round(H*d);
+  ctx.setTransform(d,0,0,d,0,0);
+  ctx.imageSmoothingEnabled=true;
   ctx.imageSmoothingQuality="high";
-  const sk=mob?Math.min(W*.36/336,H*.2/432):.62*u,rows=mob?[.6*H,.89*H]:[.82*H];
-  slots=[0,1,2,3].map(i=>{const x=mob?W*(i%2?.74:.26):W/2+(i-1.5)*290*u,b=mob?rows[i>>1]:rows[0];return{X:x,Y:b-215*sk,k:sk,f:855,b}});
-  A=mob?{a:{X:W/2,Y:H*.74,k:Math.min(W*.0021,H*.42/432),f:855},b:{X:W/2,Y:H*.64,k:Math.min(W*.0021,H*.42/432),f:855},
-    x:{X:W*.29,Y:H*.62,k:Math.min(W*.5/336,H*.6/973),f:586},c:{X:W/2,Y:H*.62,k:Math.min(W*.0031,H*.0022),f:685}}
-   :{a:{X:W/2+330*u,Y:H*.53,k:1.32*u,f:855},b:{X:W/2+40*u,Y:H*.54,k:1.2*u,f:855},
-    x:{X:W/2+40*u,Y:H*.53,k:.75*u,f:586},c:{X:W/2+260*u,Y:H*.52,k:2.1*u,f:685}};
-  $("tags").querySelectorAll("li").forEach((el,i)=>{const p=slots[i];el.style.left=p.X+"px";
-    const topY=[713,662,638,640][i];el.style.top=(mob?p.b+16:p.Y+(topY-855)*p.k-14*u)+"px"});
-  $("layers").querySelectorAll("li").forEach((el,i)=>{const x=A.x;el.style.left=x.X+(170*x.k+(mob?34:100*u))+"px";el.style.top=x.Y+(LAB[i]-586)*x.k+"px"});
+
+  // Vitrine final com 4 variações maiores e bem assentadas (sem colisão no mobile 2x2)
+  const sk=mob?Math.min(W*.36/430,H*.215/560):.56*u;
+  const rows=mob?[.50*H,.79*H]:[.80*H];
+  slots=[0,1,2,3].map(i=>{
+    const x=mob?W*(i%2?.74:.26):W/2+(i-1.5)*300*u;
+    const b=mob?rows[i>>1]:rows[0];
+    return{X:x,Y:b-235*sk,k:sk,f:835,b};
+  });
+
+  // Câmeras ampliadas no produto montado e escala exata na visão explodida sem sobreposição
+  A=mob?{
+    a:{X:W/2,   Y:H*.72, k:Math.min(W*.80/430,H*.48/620), f:725},
+    b:{X:W/2,   Y:H*.66, k:Math.min(W*.74/430,H*.44/620), f:710},
+    x:{X:W*.30, Y:H*.61, k:Math.min(W*.52/430,H*.64/1700),f:852},
+    c:{X:W/2,   Y:H*.64, k:Math.min(W*.98/430,H*.68/560), f:680}
+  }:{
+    a:{X:W/2+290*u, Y:H*.52, k:1.08*u, f:725},
+    b:{X:W/2+55*u,  Y:H*.53, k:0.98*u, f:715},
+    x:{X:W/2+35*u,  Y:H*.51, k:0.425*u,f:852},
+    c:{X:W/2+260*u, Y:H*.52, k:1.42*u, f:695}
+  };
+
+  // Rótulos horizontais alinhados numa mesma linha-base acima dos copos (desktop)
+  const labelRowY = slots[2].Y + (440 - 835) * slots[2].k - 22 * u;
+  $("tags").querySelectorAll("li").forEach((el,i)=>{
+    const p=slots[i];el.style.left=p.X+"px";
+    el.style.top=(mob?p.b+10:labelRowY)+"px";
+  });
+  $("layers").querySelectorAll("li").forEach((el,i)=>{
+    const x=A.x;
+    el.style.left=x.X+(235*x.k+(mob?24:96*u))+"px";
+    el.style.top=x.Y+(LAB[i]-852)*x.k+"px";
+  });
 }
+
 function show(el,o){el.style.opacity=o;el.style.visibility=o<.01?"hidden":"visible"}
-const VAR=[["acai"],["acai","gran"],["acai","gran","milk","top"],["acai","milk"]];
+
 function cup(cam,e,c,want,alpha,t,intro,sweep){
   ORDER.forEach((name,i)=>{
     const base=name==="front"?"cup":name;
-    if(base!=="cup"&&want.indexOf(name)<0)return;
-    if(name==="front"&&e>.9)return;
-    const l=L[base];let y=lerp(l.y,l.n,e),s=lerp(l.s,1,e),al=alpha,dy=0;
-    // no açaí, no copo e nas coberturas, a ordem de queda segue a montagem
-    if(intro<1){const q=base==="cup"?0:i*.11,p=clamp((intro-q)/.42,0,1),z=1-Math.pow(1-p,3);dy=-520*(1-z);al*=Math.min(1,p*3)}
-    if(name!=="acai"&&c>0){y+=(y-690)*c*1.1;al*=1-c}
+    if(base!=="cup"&&want.indexOf(base)<0)return;
+    if(name==="front"&&e>.82)return;
+    const im=spr[name];
+    if(!im)return;
+    const l=L[base];
+    const ratio=im.height/im.width;
+    const drawW=l.w*lerp(l.s,1,e);
+    const drawH=drawW*ratio;
+    let y=lerp(l.y,l.n,e),al=alpha,dy=0;
+
+    if(intro<1){
+      const q=base==="cup"?0:i*.10;
+      const p=clamp((intro-q)/.42,0,1);
+      const z=1-Math.pow(1-p,3);
+      dy=-480*(1-z);
+      al*=Math.min(1,p*3);
+    }
+    if(base!=="acai"&&c>0){
+      y+=(y-690)*c*1.25;
+      al*=1-c;
+    }
     if(al<=.003)return;
-    dy+=Math.sin(t*1.3+i*1.7)*5*e;
-    let src=spr[name];
+
+    // Flutuação suave quando aberto
+    dy+=Math.sin(t*1.25+i*1.6)*7*e;
+
+    let src=im;
     if(name==="acai"&&sweep>0&&sweep<1){
-      tx.globalCompositeOperation="source-over";tx.clearRect(0,0,864,1152);tx.drawImage(src,0,0);
-      tx.globalCompositeOperation="source-atop";const x=lerp(150,714,sweep),g=tx.createLinearGradient(x-80,600,x+80,660);
-      g.addColorStop(0,"rgba(255,225,240,0)");g.addColorStop(.5,"rgba(255,225,240,.3)");g.addColorStop(1,"rgba(255,225,240,0)");
-      tx.fillStyle=g;tx.fillRect(0,0,864,1152);src=tmp}
-    const k=cam.k*s;ctx.globalAlpha=al;
-    ctx.drawImage(src,cam.X-432*k,cam.Y+(y+dy-cam.f)*cam.k-l.n*k,864*k,1152*k);
-  });ctx.globalAlpha=1;
+      if(tmp.width!==im.width||tmp.height!==im.height){tmp.width=im.width;tmp.height=im.height}
+      tx.globalCompositeOperation="source-over";
+      tx.clearRect(0,0,tmp.width,tmp.height);
+      tx.drawImage(im,0,0);
+      tx.globalCompositeOperation="source-atop";
+      const gx=lerp(-tmp.width*0.2,tmp.width*1.2,sweep);
+      const g=tx.createLinearGradient(gx-tmp.width*0.18,0,gx+tmp.width*0.18,tmp.height*0.35);
+      g.addColorStop(0,"rgba(255,220,245,0)");
+      g.addColorStop(.5,"rgba(255,220,245,.28)");
+      g.addColorStop(1,"rgba(255,220,245,0)");
+      tx.fillStyle=g;tx.fillRect(0,0,tmp.width,tmp.height);
+      src=tmp;
+    }
+
+    const dw=drawW*cam.k,dh=drawH*cam.k;
+    const cx=cam.X,cy=cam.Y+(y+dy-cam.f)*cam.k;
+    ctx.globalAlpha=al;
+    ctx.drawImage(src,cx-dw/2,cy-dh/2,dw,dh);
+  });
+  ctx.globalAlpha=1;
 }
-function plinth(p,a){
-  const w=205*p.k,h=mob?10:H-p.b,r=26*p.k;ctx.globalAlpha=a;
-  const g=ctx.createLinearGradient(p.X-w,0,p.X+w,0);g.addColorStop(0,"#3A2048");g.addColorStop(1,"#1C0E27");
-  ctx.fillStyle=g;ctx.beginPath();ctx.ellipse(p.X,p.b+h,w,r,0,0,Math.PI);ctx.lineTo(p.X-w,p.b-4);ctx.lineTo(p.X+w,p.b-4);ctx.closePath();ctx.fill();
-  ctx.fillStyle="#472A57";ctx.beginPath();ctx.ellipse(p.X,p.b-4,w,r,0,0,Math.PI*2);ctx.fill();ctx.globalAlpha=1;
+
+function drawReadyCup(p,key,alpha){
+  const im=spr[key];if(!im||alpha<=.003)return;
+  const ratio=im.height/im.width;
+  const drawW=430;
+  const dw=drawW*p.k,dh=dw*ratio;
+  const bottomY=p.b+18*p.k;
+  ctx.globalAlpha=alpha;
+  ctx.drawImage(im,p.X-dw/2,bottomY-dh,dw,dh);
+  ctx.globalAlpha=1;
 }
-const dust=Array.from({length:46},(_,i)=>({x:(i*.618)%1,y:(i*.377)%1,r:.6+(i%4)*.45,v:.006+(i%5)*.003}));
+
+function groundShadow(p,a){
+  const rx=172*p.k,ry=24*p.k,sy=p.b+14*p.k;
+  ctx.globalAlpha=a;
+  const g=ctx.createRadialGradient(p.X,sy,rx*.1,p.X,sy,rx);
+  g.addColorStop(0,"rgba(8,2,14,.55)");
+  g.addColorStop(.55,"rgba(8,2,14,.22)");
+  g.addColorStop(1,"rgba(8,2,14,0)");
+  ctx.save();
+  ctx.translate(p.X,sy);ctx.scale(1,ry/rx);
+  ctx.fillStyle=g;
+  ctx.beginPath();ctx.arc(0,0,rx,0,Math.PI*2);ctx.fill();
+  ctx.restore();
+  ctx.globalAlpha=1;
+}
+
+const FALL_KEYS=["straw","milk","top","acai","logo","cone","bowl"];
+const FALL_SEQ=["cone","straw","logo","bowl","milk","cone","top","acai","bowl","logo"];
+const fallSprites={};
+const drops=Array.from({length:22},(_,i)=>{
+  const k=FALL_SEQ[i%FALL_SEQ.length];
+  const isHeroDrop=k==="logo"||k==="cone"||k==="bowl";
+  return {
+    k,
+    x:((i*.6180339+.11)%1),
+    y:((i*.377+.05)%1),
+    sz:k==="cone"?68+(i%3)*16:k==="bowl"?66+(i%3)*14:k==="logo"?54+(i%3)*12:42+(i%5)*14,
+    vy:.070+(i%5)*.024,
+    sway:10+(i%4)*7,
+    sfreq:.55+(i%5)*.18,
+    phase:i*1.37,
+    rot:(i*1.1)%(Math.PI*2),
+    vrot:(i%2?1:-1)*(isHeroDrop?.30:.45+(i%4)*.24),
+    op:isHeroDrop?.46+(i%3)*.12:.26+(i%4)*.085
+  };
+});
+
+function makeFallSprites(){
+  FALL_KEYS.forEach(k=>{
+    const im=imgs[k];if(!im)return;
+    const maxW=140;
+    if(k==="logo"){
+      const s=132,c=document.createElement("canvas");
+      c.width=s;c.height=s;
+      const g=c.getContext("2d");
+      g.beginPath();
+      g.roundRect(4,4,s-8,s-8,26);
+      g.save();g.clip();
+      g.fillStyle="#8D338D";g.fillRect(0,0,s,s);
+      g.drawImage(im,4,4,s-8,s-8);
+      g.restore();
+      g.lineWidth=4;g.strokeStyle="rgba(255,255,255,.78)";
+      g.beginPath();g.roundRect(4,4,s-8,s-8,26);g.stroke();
+      fallSprites[k]=c;
+      return;
+    }
+    const ratio=im.height/im.width;
+    const c=document.createElement("canvas");
+    c.width=maxW;c.height=Math.max(1,Math.round(maxW*ratio));
+    c.getContext("2d").drawImage(im,0,0,c.width,c.height);
+    fallSprites[k]=c;
+  });
+}
+
+function drawFallingIngredients(t,s,fade){
+  if(fade<=.01)return;
+  drops.forEach(d=>{
+    const im=fallSprites[d.k];if(!im)return;
+    const prog=((d.y+t*d.vy+s*(.9+d.vy*4))%1.35)-.18;
+    const x=d.x*W+Math.sin(t*d.sfreq+d.phase)*d.sway;
+    const y=prog*H;
+    const dw=d.sz*(mob?0.72:1),dh=dw*(im.height/im.width);
+    const angle=d.rot+t*d.vrot+s*2.2*(d.vrot>0?1:-1);
+    ctx.save();
+    ctx.globalAlpha=d.op*fade;
+    ctx.translate(x,y);
+    ctx.rotate(angle);
+    ctx.drawImage(im,-dw/2,-dh/2,dw,dh);
+    ctx.restore();
+  });
+  ctx.globalAlpha=1;
+}
+
 function feather(){
   const f=(x0,y0,x1,y1)=>{const g=ctx.createLinearGradient(x0,y0,x1,y1);g.addColorStop(0,BG);g.addColorStop(1,BG0);ctx.fillStyle=g;ctx.fillRect(0,0,W,H)};
   const m=W*.08;f(0,0,m,0);f(W,0,W-m,0);f(0,H,0,H*.9);
 }
+
 function frame(now){
   raf=0;if(!ready)return;
   const r=story.getBoundingClientRect(),goal=clamp(-r.top/Math.max(1,r.height-H),0,1);
   sm+=(goal-sm)*.13;if(Math.abs(goal-sm)<.0002)sm=goal;
   const s=sm,t=now/1000;if(!born)born=now;
-  const intro=s>.004?1:clamp((now-born)/2400,0,1);
+  const intro=s>.004?1:clamp((now-born)/2200,0,1);
   let cam=mix(A.a,A.b,ramp(s,.02,.14));
-  cam=mix(cam,A.x,ramp(s,.30,.40));cam=mix(cam,A.c,ramp(s,.55,.68));cam=mix(cam,slots[2],ramp(s,.75,.88));
-  const back=1-ramp(s,.75,.84),e=ramp(s,.30,.40)*back,c=ramp(s,.55,.68)*back,line=ramp(s,.765,.845);
+  cam=mix(cam,A.x,ramp(s,.28,.40));
+  cam=mix(cam,A.c,ramp(s,.55,.68));
+  cam=mix(cam,slots[2],ramp(s,.75,.88));
+  const back=1-ramp(s,.75,.84),e=ramp(s,.28,.40)*back,c=ramp(s,.55,.68)*back,line=ramp(s,.765,.845);
+
   ctx.globalAlpha=1;ctx.fillStyle=BG;ctx.fillRect(0,0,W,H);
-  ctx.fillStyle="#EBD9F2";dust.forEach((d,i)=>{const y=(d.y+t*d.v+s*(.4+d.r*.5))%1;ctx.globalAlpha=.16+.2*Math.abs(Math.sin(t*.7+i));ctx.beginPath();ctx.arc(d.x*W,y*H,d.r,0,7);ctx.fill()});ctx.globalAlpha=1;
-  if(line>0)slots.forEach((p,i)=>{plinth(p,line);if(i!==2)cup(p,0,0,VAR[i],line,t,1,0)});
+  // Ingredientes reais caindo e girando suavemente no fundo (sem glow)
+  drawFallingIngredients(t,s,1-line*.65);
+
+  if(line>0)slots.forEach((p,i)=>{groundShadow(p,line);if(i!==2){if(READY_CUP[i])drawReadyCup(p,READY_CUP[i],line);else cup(p,0,0,VAR[i],line,t,1,0)}});
   cup(cam,e,c,VAR[2],1,t,intro,ramp(s,.57,.75));
   if(c>0&&line<1){ctx.globalAlpha=1-line;feather();ctx.globalAlpha=1}
+
   const out=1-ramp(s,.555,.585),x=A.x;
   $("layers").querySelectorAll("li").forEach((el,i)=>{
-    const st=.36+i*.007,o=ramp(s,st,st+.012)*out;show(el,o);
-    if(o>.01){const x0=x.X+165*x.k+6,x1=x.X+170*x.k+(mob?28:88*u),y=x.Y+(LAB[i]-586)*x.k;
-      ctx.globalAlpha=o;ctx.strokeStyle=AC;ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(x0,y);ctx.lineTo(lerp(x0,x1,o),y);ctx.stroke();ctx.globalAlpha=1}
+    const st=.34+i*.012,o=ramp(s,st,st+.02)*out;
+    show(el,o);
+    if(o>.01){
+      const x0=x.X+215*x.k+6,x1=x.X+235*x.k+(mob?18:84*u),y=x.Y+(LAB[i]-852)*x.k;
+      ctx.globalAlpha=o;ctx.strokeStyle=AC;ctx.lineWidth=1.5;
+      ctx.beginPath();ctx.moveTo(x0,y);ctx.lineTo(lerp(x0,x1,o),y);ctx.stroke();
+      ctx.globalAlpha=1;
+    }
   });
-  show($("a1"),1-ramp(s,.02,.085));show($("cue"),1-ramp(s,.005,.03));
-  show($("a2"),ramp(s,.06,.12)*out);show($("a3"),ramp(s,.60,.65)*(1-ramp(s,.725,.76)));
-  show($("a4"),ramp(s,.80,.88));$("tags").querySelectorAll("li").forEach((el,i)=>show(el,ramp(s,.83+i*.008,.865+i*.008)));
+  show($("a1"),1-ramp(s,.02,.085));
+  show($("cue"),1-ramp(s,.005,.03));
+  show($("a2"),ramp(s,.06,.12)*out);
+  show($("a3"),ramp(s,.60,.65)*(1-ramp(s,.725,.76)));
+  show($("a4"),ramp(s,.80,.88));
+  show($("lineup-note"),ramp(s,.84,.91));
+  $("tags").querySelectorAll("li").forEach((el,i)=>show(el,ramp(s,.83+i*.008,.865+i*.008)));
   if(visible)raf=requestAnimationFrame(frame);
 }
+
 function kick(){if(ready&&visible&&!raf)raf=requestAnimationFrame(frame)}
 function still(){ready=false;story.classList.remove("live")}
+function reveal(){still();document.querySelectorAll(".act,#layers li,#tags li").forEach(el=>show(el,1))}
+
 function boot(){
   if(ready)return;clearTimeout(guard);
-  try{["top","milk","gran","acai","cup"].forEach(n=>spr[n]=sprite(n));spr.front=sprite("cup",true);
-    story.classList.add("live");size();ready=true;kick()}catch(err){still()}
+  try{
+    Object.keys(SRC).forEach(k=>spr[k]=imgs[k]);
+    spr.front=makeFrontRim(imgs.cup);
+    makeFallSprites();
+    story.classList.add("live");
+    size();ready=true;kick();
+  }catch(err){still()}
 }
+
 story.classList.add("live");
-["a2","a3","a4"].forEach(i=>show($(i),0));document.querySelectorAll("#layers li,#tags li").forEach(el=>show(el,0));
-function reveal(){still();document.querySelectorAll(".act,#layers li,#tags li").forEach(el=>show(el,1))}
-const guard=setTimeout(()=>{if(!ready)reveal()},7000);
-if(img.complete&&img.naturalWidth)boot();else{img.addEventListener("load",boot);img.addEventListener("error",reveal)}
+["a2","a3","a4","lineup-note"].forEach(i=>show($(i),0));
+document.querySelectorAll("#layers li,#tags li").forEach(el=>show(el,0));
+const guard=setTimeout(()=>{if(!ready)reveal()},9000);
+
+const keys=Object.keys(SRC);
+let loaded=0;
+keys.forEach(k=>{
+  const im=new Image();
+  im.onload=()=>{imgs[k]=im;if(++loaded===keys.length)boot()};
+  im.onerror=reveal;
+  im.src=SRC[k];
+});
+
 addEventListener("resize",()=>{if(ready){size();kick()}});
 new IntersectionObserver(en=>{visible=en[0].isIntersecting;kick()}).observe(stage);
 })();
 
+(function(){
+const lb=document.getElementById("lightbox"),img=document.getElementById("lb-img"),cap=document.getElementById("lb-cap"),link=document.getElementById("lb-link"),close=document.getElementById("lb-close");
+if(!lb)return;
+const hide=()=>{lb.classList.remove("open");img.src=""};
+document.querySelectorAll(".gal-card").forEach(btn=>{
+  btn.addEventListener("click",()=>{
+    img.src=btn.dataset.src;
+    img.alt=btn.querySelector("img").alt;
+    cap.textContent=btn.dataset.cap;
+    link.href=btn.dataset.href;
+    lb.classList.add("open");
+  });
+});
+close.addEventListener("click",hide);
+lb.addEventListener("click",e=>{if(e.target===lb)hide()});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&lb.classList.contains("open"))hide()});
+})();
+
+(function(){
+if(!matchMedia("(hover: hover) and (pointer: fine)").matches||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+const cv=document.getElementById("ice-trail");
+if(!cv)return;
+const ctx=cv.getContext("2d");
+if(!ctx)return;
+
+// Paleta realista de sorvete de massa/soft intercalando lentamente
+const FLAVORS=[
+  {name:"flocos",    base:[250,241,221], deep:[217,199,165], hi:[255,253,246], swirl:[235,221,191], chip:"#2A1409", chipHi:"#5E3520", mode:"flakes"},
+  {name:"menta",     base:[124,224,178], deep:[74,173,131],  hi:[210,252,232], swirl:[96,196,151],  chip:"#23120B", chipHi:"#553020", mode:"flakes"},
+  {name:"chocolate", base:[92,46,25],    deep:[54,23,11],    hi:[168,104,68],  swirl:[122,64,36],   chip:"#33160A", chipHi:"#8C5032", mode:"fudge"},
+  {name:"morango",   base:[242,125,158], deep:[192,70,104],  hi:[255,214,226], swirl:[214,62,102],  chip:"#FFE1A8", chipHi:"#9E1E42", mode:"berry"}
+];
+
+const rgb=(a,alpha=1)=>`rgba(${a[0]|0},${a[1]|0},${a[2]|0},${alpha})`;
+const mixC=(a,b,t)=>[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t];
+const lerp=(a,b,t)=>a+(b-a)*t;
+
+let W=1,H=1,dpr=1;
+const resize=()=>{
+  dpr=Math.min(devicePixelRatio||1,2);
+  W=innerWidth;H=innerHeight;
+  cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+};
+resize();
+addEventListener("resize",resize);
+
+const pts=[];
+let raf=0,active=false,lastFrame=0;
+let tx=0,ty=0,px=0,py=0,vx=0,vy=0,heading=0;
+let lastEmitX=0,lastEmitY=0,flavorClock=0,prevIdx=0,currIdx=0,blendT=1;
+
+const LIFE=1450;          // rastro dura ~1.45s afinando devagar
+const FLAVOR_MS=2800;     // troca lenta e suave entre sabores (~2.8s por sabor)
+const BLEND_MS=520;       // transição cremosa mesclando um sabor no outro
+const FOLLOW_K=0.11;      // delay orgânico ao seguir o mouse
+const MIN_STEP=3.8;       // densidade alta para massa bem contínua e realista
+
+function makeFlavorSample(t){
+  const a=FLAVORS[prevIdx],b=FLAVORS[currIdx];
+  const e=t*t*(3-2*t);
+  return {
+    base:mixC(a.base,b.base,e),
+    deep:mixC(a.deep,b.deep,e),
+    hi:mixC(a.hi,b.hi,e),
+    swirl:mixC(a.swirl,b.swirl,e),
+    chip:e<.5?a.chip:b.chip,
+    chipHi:e<.5?a.chipHi:b.chipHi,
+    mode:e<.5?a.mode:b.mode
+  };
+}
+
+function makeInclusions(mode,r){
+  const list=[];
+  if(mode==="flakes"){
+    const n=Math.random()<.72?2:1;
+    for(let i=0;i<n;i++){
+      const ang=Math.random()*Math.PI*2;
+      const rad=(0.12+Math.random()*0.72)*r;
+      list.push({
+        type:"flake",ox:Math.cos(ang)*rad,oy:Math.sin(ang)*rad,
+        w:3.2+Math.random()*5.2,h:1.8+Math.random()*3.2,
+        rot:Math.random()*Math.PI,skew:(Math.random()-.5)*.6
+      });
+    }
+  }else if(mode==="berry"){
+    if(Math.random()<.65){
+      const ang=Math.random()*Math.PI*2,rad=Math.random()*r*.75;
+      list.push({type:"seed",ox:Math.cos(ang)*rad,oy:Math.sin(ang)*rad,sz:1.3+Math.random()*1.1,rot:Math.random()*Math.PI});
+    }
+    if(Math.random()<.42){
+      const ang=Math.random()*Math.PI*2,rad=Math.random()*r*.65;
+      list.push({type:"jam",ox:Math.cos(ang)*rad,oy:Math.sin(ang)*rad,sz:4+Math.random()*4.5});
+    }
+  }else if(mode==="fudge"){
+    if(Math.random()<.45){
+      const ang=Math.random()*Math.PI*2,rad=Math.random()*r*.58;
+      list.push({type:"fudge",ox:Math.cos(ang)*rad,oy:Math.sin(ang)*rad,sz:4.5+Math.random()*5});
+    }
+  }
+  return list;
+}
+
+function wake(){if(!raf){lastFrame=performance.now();raf=requestAnimationFrame(draw)}}
+
+addEventListener("pointermove",e=>{
+  if(e.pointerType==="touch")return;
+  tx=e.clientX;ty=e.clientY;
+  if(!active){
+    // Inicia levemente atrás do primeiro ponto para dar sensação imediata de peso/delay
+    px=tx;py=ty;lastEmitX=tx;lastEmitY=ty;active=true;
+  }
+  wake();
+},{passive:true});
+
+addEventListener("pointerleave",()=>{active=false});
+
+function drawScoopTip(x,y,ang,r,col,alpha){
+  if(alpha<=.01)return;
+  ctx.save();
+  ctx.translate(x,y);
+  ctx.rotate(ang);
+  ctx.globalAlpha=alpha*0.34;
+  ctx.fillStyle="rgba(20,3,26,0.9)";
+  ctx.beginPath();ctx.ellipse(2,5,r*1.08,r*0.92,0,0,Math.PI*2);ctx.fill();
+
+  const g=ctx.createRadialGradient(-r*0.3,-r*0.34,r*0.1,0,0,r*1.05);
+  g.addColorStop(0,rgb(col.hi,1));
+  g.addColorStop(0.45,rgb(col.base,1));
+  g.addColorStop(1,rgb(col.deep,1));
+  ctx.globalAlpha=alpha*0.96;
+  ctx.fillStyle=g;
+  ctx.beginPath();ctx.ellipse(0,0,r*1.04,r*0.92,0,0,Math.PI*2);ctx.fill();
+
+  // Espiral sutil na ponta de sorvete
+  ctx.globalAlpha=alpha*0.42;
+  ctx.strokeStyle=rgb(col.hi,1);
+  ctx.lineWidth=2.6;
+  ctx.lineCap="round";
+  ctx.beginPath();ctx.arc(-r*0.14,-r*0.18,r*0.42,-2.2,0.5);ctx.stroke();
+  ctx.restore();
+}
+
+function draw(now){
+  raf=0;
+  const dt=Math.min(48,Math.max(8,now-(lastFrame||now)));
+  lastFrame=now;
+
+  // Física com leve delay elástico seguindo o mouse
+  const k=1-Math.pow(1-FOLLOW_K,dt/16.667);
+  const dx=tx-px,dy=ty-py;
+  const d=Math.hypot(dx,dy);
+
+  if(active||d>1.2){
+    const prevX=px,prevY=py;
+    px+=dx*k;py+=dy*k;
+    vx=px-prevX;vy=py-prevY;
+    const step=Math.hypot(px-lastEmitX,py-lastEmitY);
+    if(step>0.4){
+      heading=Math.atan2(py-prevY,px-prevX);
+    }
+    if(step>=MIN_STEP){
+      flavorClock+=dt+step*1.4;
+      if(flavorClock>=FLAVOR_MS){
+        flavorClock=0;
+        prevIdx=currIdx;
+        currIdx=(currIdx+1)%FLAVORS.length;
+        blendT=0;
+      }
+      if(blendT<1)blendT=Math.min(1,blendT+dt/BLEND_MS);
+
+      const speed=Math.hypot(vx,vy);
+      const radius=Math.min(24,Math.max(15,21-speed*0.12))+Math.sin(now*0.012)*1.6;
+      const col=makeFlavorSample(blendT);
+      const n=Math.max(1,Math.min(5,Math.ceil(step/6)));
+      for(let i=1;i<=n;i++){
+        const u=i/n;
+        const ix=lerp(lastEmitX,px,u),iy=lerp(lastEmitY,py,u);
+        const wAng=heading+Math.PI/2;
+        pts.push({
+          x:ix,y:iy,nx:Math.cos(wAng),ny:Math.sin(wAng),ang:heading,
+          r:radius+(Math.sin(now*0.018+i)*1.1),
+          t:now,col,
+          inc:makeInclusions(col.mode,radius),
+          ripple:Math.sin((ix+iy)*0.055)*0.5+0.5
+        });
+      }
+      lastEmitX=px;lastEmitY=py;
+      if(pts.length>260)pts.splice(0,pts.length-260);
+    }
+  }
+
+  while(pts.length&&now-pts[0].t>LIFE)pts.shift();
+  ctx.clearRect(0,0,W,H);
+
+  // 1. Sombra de massa espessa pousada sobre o site
+  for(let i=0;i<pts.length;i++){
+    const p=pts[i];
+    const life=Math.max(0,1-(now-p.t)/LIFE);
+    const ease=Math.pow(life,1.45);
+    const r=p.r*(0.42+0.58*ease);
+    ctx.globalAlpha=ease*0.26;
+    ctx.fillStyle="rgba(20,3,28,0.92)";
+    ctx.beginPath();
+    ctx.ellipse(p.x+2.5,p.y+5.5,r*1.08,r*0.92,p.ang,0,Math.PI*2);
+    ctx.fill();
+  }
+
+  // 2. Corpo cremoso do sorvete com estrias/ondinhas de bico
+  for(let i=0;i<pts.length;i++){
+    const p=pts[i];
+    const life=Math.max(0,1-(now-p.t)/LIFE);
+    const ease=Math.pow(life,1.25);
+    const r=p.r*(0.40+0.60*ease);
+
+    // Base mais funda/sombreada na borda inferior
+    ctx.globalAlpha=ease*0.94;
+    ctx.fillStyle=rgb(p.col.deep,1);
+    ctx.beginPath();
+    ctx.ellipse(p.x-p.nx*r*0.18,p.y-p.ny*r*0.18+1.8,r*1.02,r*0.90,p.ang,0,Math.PI*2);
+    ctx.fill();
+
+    // Massa principal cremosa
+    const g=ctx.createRadialGradient(p.x-r*0.28,p.y-r*0.32,r*0.08,p.x,p.y,r*1.08);
+    g.addColorStop(0,rgb(p.col.hi,1));
+    g.addColorStop(0.42,rgb(p.col.base,1));
+    g.addColorStop(1,rgb(p.col.deep,1));
+    ctx.fillStyle=g;
+    ctx.beginPath();
+    ctx.ellipse(p.x,p.y,r,r*0.88,p.ang,0,Math.PI*2);
+    ctx.fill();
+
+    // Sulco/mescla longitudinal (efeito de sorvete de bico/colher)
+    ctx.globalAlpha=ease*(0.32+p.ripple*0.2);
+    ctx.fillStyle=rgb(p.col.swirl,1);
+    ctx.beginPath();
+    ctx.ellipse(p.x+p.nx*r*0.24,p.y+p.ny*r*0.24,r*0.58,r*0.28,p.ang,0,Math.PI*2);
+    ctx.fill();
+
+    // Crista iluminada acetinada
+    ctx.globalAlpha=ease*0.42;
+    ctx.fillStyle=rgb(p.col.hi,1);
+    ctx.beginPath();
+    ctx.ellipse(p.x-p.nx*r*0.26-1,p.y-p.ny*r*0.26-1.5,r*0.46,r*0.20,p.ang,0,Math.PI*2);
+    ctx.fill();
+  }
+
+  // 3. Inclusões reais: flocos de chocolate, calda de ganache e sementinhas de morango
+  for(let i=0;i<pts.length;i++){
+    const p=pts[i];
+    const life=Math.max(0,1-(now-p.t)/LIFE);
+    const ease=Math.pow(life,1.2);
+    const scale=0.45+0.55*ease;
+    if(!p.inc.length)continue;
+    for(let j=0;j<p.inc.length;j++){
+      const it=p.inc[j];
+      const ix=p.x+it.ox*scale,iy=p.y+it.oy*scale;
+      if(it.type==="flake"){
+        ctx.save();
+        ctx.translate(ix,iy);
+        ctx.rotate(it.rot);
+        ctx.transform(1,0,it.skew,1,0,0);
+        ctx.globalAlpha=ease*0.92;
+        ctx.fillStyle=p.col.chip;
+        ctx.fillRect(-it.w*scale/2,-it.h*scale/2,it.w*scale,it.h*scale);
+        ctx.globalAlpha=ease*0.45;
+        ctx.fillStyle=p.col.chipHi;
+        ctx.fillRect(-it.w*scale/2,-it.h*scale/2,it.w*scale*0.65,it.h*scale*0.35);
+        ctx.restore();
+      }else if(it.type==="seed"){
+        ctx.save();
+        ctx.translate(ix,iy);ctx.rotate(it.rot);
+        ctx.globalAlpha=ease*0.78;
+        ctx.fillStyle=p.col.chip;
+        ctx.beginPath();ctx.ellipse(0,0,it.sz*scale,it.sz*0.58*scale,0,0,Math.PI*2);ctx.fill();
+        ctx.restore();
+      }else if(it.type==="jam"||it.type==="fudge"){
+        ctx.globalAlpha=ease*(it.type==="fudge"?0.46:0.38);
+        ctx.fillStyle=p.col.chipHi;
+        ctx.beginPath();ctx.arc(ix,iy,it.sz*scale,0,Math.PI*2);ctx.fill();
+      }
+    }
+  }
+
+  // 4. Ponta cremosa de sorvete seguindo o mouse com delay
+  if(pts.length){
+    const tail=pts[pts.length-1];
+    const tipLife=Math.max(0,1-(now-tail.t)/LIFE);
+    drawScoopTip(px,py,heading,Math.max(15,tail.r*0.92),tail.col,tipLife);
+  }
+
+  ctx.globalAlpha=1;
+  if(pts.length||active||d>1.2){
+    raf=requestAnimationFrame(draw);
+  }
+}
+})();
 </script>
 </body>
 </html>
